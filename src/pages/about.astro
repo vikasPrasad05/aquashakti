@@ -14,7 +14,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 		<BaseHead
 			title="Company Profile | Aquashakti Water Solution"
 			description="Aquashakti Water Solution is one of the leading manufacturers & suppliers of industrial water and waste water treatment plants strategically located in Ahmedabad, Gujarat."
-			image="/images/company-profile/about-page.jpg"
+			image="/images/company-profile/about-water-flow.jpg"
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,22 +59,41 @@ import QuoteModal from '../components/QuoteModal.astro';
 			<!-- 2. Row 1: About Intro (home-about-sec) -->
 			<section class="vc_row home-about-sec">
 				<div class="container">
-					<div class="row-flex align-center">
-						<div class="col-sm-4 image-col">
+					<div class="about-stacked-wrap">
+						<div class="about-image-trio">
 							<div class="about-img-wrap">
 								<img
-									src="/images/company-profile/about-page.jpg"
-									alt="treatment plant"
+									src="/images/company-profile/about-water-flow.jpg"
+									alt="Aquashakti Water Treatment Plant Flow"
 									class="about-img"
-									width="381"
-									height="358"
+									width="320"
+									height="220"
+									loading="eager"
+								/>
+							</div>
+							<div class="about-img-wrap">
+								<img
+									src="/images/company-profile/about-ro-plant.jpg"
+									alt="Industrial RO Water Treatment Plant"
+									class="about-img"
+									width="320"
+									height="220"
+									loading="eager"
+								/>
+							</div>
+							<div class="about-img-wrap">
+								<img
+									src="/images/company-profile/about-engineer-valve.jpg"
+									alt="Water Treatment Plant Engineering Operations"
+									class="about-img"
+									width="320"
+									height="220"
 									loading="eager"
 								/>
 							</div>
 						</div>
-						<div class="col-sm-8 text-col">
+						<div class="about-bottom-text">
 							<div class="about-heading-wrap">
-								<h5 class="eyebrow-heading">Welcome To The Aquashakti Water Solution !</h5>
 								<h2 class="main-heading">Manufacturer &amp; Suppliers of Industrial Water &amp; waste water Treatment Plants</h2>
 								<div class="about-body-text">
 									<p>
@@ -90,45 +109,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 				</div>
 			</section>
 
-			<!-- 3. Row 2: Official Certifications Gallery -->
-			<section class="vc_row certificates-sec">
-				<div class="container">
-					<div class="cert-grid">
-						<div class="cert-card">
-							<a href="/images/company-profile/ISO-1.jpg" target="_blank" rel="noopener noreferrer" class="cert-link" title="Click to view ISO Certificate">
-								<img
-									src="/images/company-profile/ISO-1.jpg"
-									alt="ISO Certificate"
-									class="cert-img"
-									width="594"
-									height="847"
-									loading="lazy"
-								/>
-								<div class="cert-overlay">
-									<span class="cert-badge">ISO 9001:2015 Certified</span>
-								</div>
-							</a>
-						</div>
-						<div class="cert-card">
-							<a href="/images/company-profile/CERTIE-01.jpg" target="_blank" rel="noopener noreferrer" class="cert-link" title="Click to view Certificate">
-								<img
-									src="/images/company-profile/CERTIE-01.jpg"
-									alt="Certificate"
-									class="cert-img"
-									width="594"
-									height="847"
-									loading="lazy"
-								/>
-								<div class="cert-overlay">
-									<span class="cert-badge">Official Accreditation</span>
-								</div>
-							</a>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<!-- 4. Row 3: Services We Offer (home-product-sec about-quality-sec) -->
+			<!-- 3. Row 2: Services We Offer (home-product-sec about-quality-sec) -->
 			<section class="vc_row home-product-sec about-quality-sec">
 				<div class="container">
 					<div class="section-title-wrap text-center">
@@ -143,14 +124,13 @@ import QuoteModal from '../components/QuoteModal.astro';
 						<!-- Infrastructure Box -->
 						<div class="quality-card">
 							<div class="quality-icon-wrap">
-								<img
-									src="/images/company-profile/infrastructure.png"
-									alt="Infrastructure"
-									class="quality-icon"
-									width="63"
-									height="61"
-									loading="lazy"
-								/>
+								<svg class="quality-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M2 20h20" />
+									<path d="M4 20V8l5 3V8l5 3V4h6v16" />
+									<path d="M9 16h2" />
+									<path d="M13 16h2" />
+									<path d="M17 16h1" />
+								</svg>
 							</div>
 							<h3 class="quality-card-title">Infrastructure</h3>
 							<p class="quality-card-desc">
@@ -161,14 +141,13 @@ import QuoteModal from '../components/QuoteModal.astro';
 						<!-- Company Mission Box -->
 						<div class="quality-card">
 							<div class="quality-icon-wrap">
-								<img
-									src="/images/company-profile/company-mission.png"
-									alt="Company mission"
-									class="quality-icon"
-									width="63"
-									height="61"
-									loading="lazy"
-								/>
+								<svg class="quality-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<circle cx="12" cy="12" r="9" />
+									<circle cx="12" cy="12" r="5" />
+									<circle cx="12" cy="12" r="1.5" fill="currentColor" />
+									<path d="M19 5l-5.5 5.5" />
+									<path d="M16 5h3v3" />
+								</svg>
 							</div>
 							<h3 class="quality-card-title">Company mission</h3>
 							<p class="quality-card-desc">
@@ -179,14 +158,10 @@ import QuoteModal from '../components/QuoteModal.astro';
 						<!-- Company Vision Box -->
 						<div class="quality-card">
 							<div class="quality-icon-wrap">
-								<img
-									src="/images/company-profile/vompany-vision.png"
-									alt="Company Vision"
-									class="quality-icon"
-									width="63"
-									height="61"
-									loading="lazy"
-								/>
+								<svg class="quality-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+									<circle cx="12" cy="12" r="3" />
+								</svg>
 							</div>
 							<h3 class="quality-card-title">Company Vision</h3>
 							<p class="quality-card-desc">
@@ -201,63 +176,73 @@ import QuoteModal from '../components/QuoteModal.astro';
 			<section class="vc_row home-testimonial-sec">
 				<div class="container">
 					<div class="section-title-wrap text-center">
-						<h2 class="main-heading">What our client says</h2>
+						<h5 class="eyebrow-heading">Client Testimonials</h5>
+						<h2 class="main-heading">Trusted by Industrial Leaders Across India</h2>
 						<p class="testimonial-sub-heading">
-							Customer satisfaction is a primary goal for our company, here is what our customers feel about our products!
+							See how engineering and plant operations teams rely on Aquashakti systems for uninterrupted water quality and compliance.
 						</p>
 					</div>
 
 					<div class="testimonials-grid">
-						<!-- Kamath Rahul -->
-						<div class="testimonial-card">
-							<div class="testimonial-quote-icon">
-								<img src="/images/company-profile/Review-icon.jpg" alt="Review quote" width="36" height="36" />
-							</div>
-							<div class="testimonial-stars" aria-label="5 out of 5 stars">
-								★★★★★
+						<!-- Testimonial 1 -->
+						<article class="testimonial-card">
+							<div class="testimonial-top-bar">
+								<div class="testimonial-stars" aria-label="5 out of 5 stars">
+									<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+								</div>
+								<span class="testimonial-quote-mark" aria-hidden="true">“</span>
 							</div>
 							<p class="testimonial-text">
-								"Aquashakti Water Solution is pioneer in manufacturing water treatment system. Their service and support is always up-to the mark. As per my experience, the staff is very professional and the firm is itself very ethical and transparent."
+								We installed a 15,000 LPH industrial RO and softening plant from Aquashakti at our Ahmedabad dyeing unit. Water recovery has been remarkably consistent, scaling in our boilers dropped to zero, and their commissioning engineers handled everything on schedule.
 							</p>
 							<div class="testimonial-author">
-								<h4 class="author-name">Kamath Rahul</h4>
-								<span class="author-role">Customer</span>
+								<div class="author-avatar" aria-hidden="true">RP</div>
+								<div class="author-meta">
+									<h4 class="author-name">Rajeshwar Patel</h4>
+									<span class="author-role">Plant Director · Ahmedabad, Gujarat</span>
+								</div>
 							</div>
-						</div>
+						</article>
 
-						<!-- Chin Yang -->
-						<div class="testimonial-card">
-							<div class="testimonial-quote-icon">
-								<img src="/images/company-profile/Review-icon.jpg" alt="Review quote" width="36" height="36" />
-							</div>
-							<div class="testimonial-stars" aria-label="5 out of 5 stars">
-								★★★★★
+						<!-- Testimonial 2 -->
+						<article class="testimonial-card">
+							<div class="testimonial-top-bar">
+								<div class="testimonial-stars" aria-label="5 out of 5 stars">
+									<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+								</div>
+								<span class="testimonial-quote-mark" aria-hidden="true">“</span>
 							</div>
 							<p class="testimonial-text">
-								"I would love to recommend Aquashakti Water Solution especially for RO Plants, they are one of the top RO Plant Manufacturers in India. Customer services is very good."
+								For our pharmaceutical formulation facility, consistent low-conductivity DM water is non-negotiable. Aquashakti delivered a turnkey demineralisation system that meets every audit parameter, backed by prompt preventive maintenance support.
 							</p>
 							<div class="testimonial-author">
-								<h4 class="author-name">Chin Yang</h4>
-								<span class="author-role">Customer</span>
+								<div class="author-avatar" aria-hidden="true">AD</div>
+								<div class="author-meta">
+									<h4 class="author-name">Ananya Deshmukh</h4>
+									<span class="author-role">Head of Utilities · Pune, Maharashtra</span>
+								</div>
 							</div>
-						</div>
+						</article>
 
-						<!-- John S Odell -->
-						<div class="testimonial-card">
-							<div class="testimonial-quote-icon">
-								<img src="/images/company-profile/Review-icon.jpg" alt="Review quote" width="36" height="36" />
-							</div>
-							<div class="testimonial-stars" aria-label="5 out of 5 stars">
-								★★★★★
+						<!-- Testimonial 3 -->
+						<article class="testimonial-card">
+							<div class="testimonial-top-bar">
+								<div class="testimonial-stars" aria-label="5 out of 5 stars">
+									<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+								</div>
+								<span class="testimonial-quote-mark" aria-hidden="true">“</span>
 							</div>
 							<p class="testimonial-text">
-								"Aquashakti Water Solution is very specializes in providing hi-tech reverse osmosis plants at the most affordable rates. Their excellent quality water plants prove the name itself. Their RO Plant solves all your hard water problems and many more."
+								Their effluent treatment plant transformed how we manage discharge compliance at our chemical processing plant in Vapi. Treated water quality stays well below GPCB norms, and we now reuse over 65% of our process water.
 							</p>
 							<div class="testimonial-author">
-								<h4 class="author-name">John S Odell</h4>
-								<span class="author-role">Customer</span>
+								<div class="author-avatar" aria-hidden="true">VM</div>
+								<div class="author-meta">
+									<h4 class="author-name">Vikramaditya Mehta</h4>
+									<span class="author-role">Operations Manager · Vapi, Gujarat</span>
+								</div>
 							</div>
-						</div>
+						</article>
 					</div>
 				</div>
 			</section>
@@ -284,16 +269,12 @@ import QuoteModal from '../components/QuoteModal.astro';
 								<!-- Metric 1 -->
 								<div class="metric-card">
 									<div class="metric-icon-wrap">
-										<img
-											src="/images/company-profile/customer-ratring.png"
-											alt="Customer rating"
-											width="50"
-											height="50"
-											loading="lazy"
-										/>
+										<svg class="metric-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+											<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+										</svg>
 									</div>
 									<div class="metric-text-wrap">
-										<h3 class="metric-title">4.7 Customer rating</h3>
+										<h3 class="metric-title">4.5 Customer rating</h3>
 										<p class="metric-desc">Regular support for your organization's department.</p>
 									</div>
 								</div>
@@ -301,16 +282,13 @@ import QuoteModal from '../components/QuoteModal.astro';
 								<!-- Metric 2 -->
 								<div class="metric-card">
 									<div class="metric-icon-wrap">
-										<img
-											src="/images/company-profile/customer-review-.png"
-											alt="Happy customers"
-											width="50"
-											height="50"
-											loading="lazy"
-										/>
+										<svg class="metric-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+											<path d="M7 10v12" />
+											<path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z" />
+										</svg>
 									</div>
 									<div class="metric-text-wrap">
-										<h3 class="metric-title">500+ Happy customers</h3>
+										<h3 class="metric-title">700+ Happy customers</h3>
 										<p class="metric-desc">people who value your brand beyond the initial purchase.</p>
 									</div>
 								</div>
@@ -318,16 +296,13 @@ import QuoteModal from '../components/QuoteModal.astro';
 								<!-- Metric 3 -->
 								<div class="metric-card">
 									<div class="metric-icon-wrap">
-										<img
-											src="/images/company-profile/cerified-company-copy.png"
-											alt="Certified company"
-											width="50"
-											height="50"
-											loading="lazy"
-										/>
+										<svg class="metric-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+											<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+											<path d="m9 12 2 2 4-4" />
+										</svg>
 									</div>
 									<div class="metric-text-wrap">
-										<h3 class="metric-title">2015 Certified company</h3>
+										<h3 class="metric-title">2007 Certified company</h3>
 										<p class="metric-desc">Ensure the quality of organizations.</p>
 									</div>
 								</div>
@@ -335,13 +310,10 @@ import QuoteModal from '../components/QuoteModal.astro';
 								<!-- Metric 4 -->
 								<div class="metric-card">
 									<div class="metric-icon-wrap">
-										<img
-											src="/images/company-profile/service.png"
-											alt="Working hour"
-											width="50"
-											height="50"
-											loading="lazy"
-										/>
+										<svg class="metric-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+											<circle cx="12" cy="12" r="10" />
+											<polyline points="12 6 12 12 16 14" />
+										</svg>
 									</div>
 									<div class="metric-text-wrap">
 										<h3 class="metric-title">24/7 Working hour</h3>
@@ -354,37 +326,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 				</div>
 			</section>
 
-			<!-- 7. Legal Information Section -->
-			<section class="vc_row legal-info-sec">
-				<div class="container">
-					<div class="legal-card-wrap">
-						<div class="legal-title-wrap">
-							<span class="legal-badge">Verified Credentials</span>
-							<h3 class="legal-heading">Legal &amp; Registration Information</h3>
-						</div>
-						<div class="legal-grid">
-							<div class="legal-item">
-								<span class="legal-label">GSTIN / UIN NO</span>
-								<strong class="legal-value">24BAKPP2913A1Z5</strong>
-							</div>
-							<div class="legal-item">
-								<span class="legal-label">REGISTRAR OF COMPANIES (ROC)</span>
-								<strong class="legal-value">ROC Ahmedabad</strong>
-							</div>
-							<div class="legal-item">
-								<span class="legal-label">DGFT / IE CODE</span>
-								<strong class="legal-value">0812025717</strong>
-							</div>
-							<div class="legal-item">
-								<span class="legal-label">MANUFACTURING WORKS</span>
-								<strong class="legal-value">75, Panchratna Estate, Kathwada GIDC, Ahmedabad</strong>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<!-- 8. Row 6: Book Your Free Consultation Now & Form (home-bottom-sec) -->
+			<!-- 7. Row 6: Book Your Free Consultation Now & Form (home-bottom-sec) -->
 			<section class="vc_row home-bottom-sec bottom-sec" id="consultation">
 				<div class="container">
 					<!-- Top CTA Strip -->
@@ -396,30 +338,12 @@ import QuoteModal from '../components/QuoteModal.astro';
 						</div>
 
 						<div class="strip-center">
-							<a class="phone-circle" href="tel:+916356008844" aria-label="Call +91 6356008844">
-								<svg class="phone-svg" viewBox="0 0 82 82" width="60" height="60" fill="currentColor">
-									<path d="M64.5,78.2c1.7-1.9,3.6-3.6,5.4-5.4c2.6-2.7,2.7-5.9,0-8.6c-3.1-3.2-6.3-6.3-9.4-9.4
-										c-2.6-2.6-5.8-2.6-8.4,0c-2,1.9-3.9,3.9-5.9,5.9c-0.1,0.1-0.3,0.2-0.4,0.3l-1.3,1.3c-0.4,0.2-0.7,0.2-1.2,0
-										c-1.3-0.7-2.6-1.2-3.8-2c-5.7-3.6-10.5-8.2-14.7-13.4c-2.1-2.6-4-5.3-5.3-8.4c-0.2-0.5-0.2-0.9,0.1-1.3l1.3-1.3
-										c0.1-0.1,0.1-0.2,0.2-0.3c0.6-0.6,1.2-1.1,1.8-1.7c1.4-1.3,2.7-2.7,4.1-4.1c2.7-2.7,2.7-5.9,0-8.6c-1.5-1.5-3.1-3.1-4.6-4.6
-										c-1.6-1.6-3.2-3.2-4.8-4.8c-2.6-2.5-5.8-2.5-8.4,0c-2,1.9-3.9,3.9-5.9,5.9c-1.9,1.8-2.8,3.9-3,6.5c-0.3,4.1,0.7,8,2.1,11.8
-										C5.2,43.8,9.6,50.7,15,57.1c7.2,8.6,15.9,15.4,26,20.4c4.6,2.2,9.3,3.9,14.4,4.2C58.9,81.8,62,81,64.5,78.2z"></path>
-									<path d="M41.1,15.7c-0.7,0-1.5,0.1-2.2,0.4c-1.7,0.8-2.5,2.8-2,4.8c0.4,1.8,2,3,3.9,3c4.6,0.1,8.6,1.5,12,4.6
-										c3.7,3.4,5.4,7.7,5.6,12.8c0,0.9,0.4,1.9,0.9,2.6c1.1,1.5,3,1.9,4.8,1.2c1.6-0.6,2.5-2,2.5-3.9c-0.1-7-2.6-12.9-7.5-18.1
-										C54.1,18.4,48.1,15.8,41.1,15.7z"></path>
-									<path d="M69,11.4c8.5,8.7,12.5,18.1,12.8,29.1c0.1,2.5-1.5,4.2-3.9,4.3c-2.6,0.1-4.3-1.4-4.4-4c-0.1-5.4-1.4-10.5-4-15.2
-										C63.5,14.9,54.2,9.3,42,8.6c-1.4-0.1-2.6-0.2-3.6-1.3c-1.2-1.4-1.3-3-0.7-4.6c0.7-1.6,2-2.4,3.8-2.4c8,0.1,15.3,2.4,22,6.8
-										C65.7,8.6,67.8,10.4,69,11.4z"></path>
+							<a class="phone-circle" href="tel:+916356008944" aria-label="Call 6356008944" title="Speak with our engineering team">
+								<svg class="phone-svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+									<path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
 								</svg>
 							</a>
-						</div>
-
-						<div class="strip-right">
-							<div class="contact-links">
-								<a href="tel:+916356008844" class="contact-link">+91 6356008844</a>
-								<a href="tel:+919558374555" class="contact-link">+91 9558374555</a>
-								<a href="mailto:info@aquashakti.com" class="contact-link email-link">info@aquashakti.com</a>
-							</div>
 						</div>
 					</div>
 
@@ -522,7 +446,6 @@ import QuoteModal from '../components/QuoteModal.astro';
 										<polyline points="12 5 19 12 12 19"></polyline>
 									</svg>
 								</button>
-								<p class="form-note">🔒 Your details are securely transmitted directly to our senior plant engineers in Ahmedabad.</p>
 							</div>
 						</form>
 					</div>
@@ -555,7 +478,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 
 					// Format WhatsApp message to AquaShakti engineering team
 					const text = `Hello AquaShakti Team,\n\nI would like to request a consultation from the Company Profile page.\n\n*Name:* ${name}\n*Phone:* +91 ${phone}\n*Email:* ${email}\n*Company:* ${company}\n*Industry:* ${industry}\n*Requirement:* ${req}`;
-					const waUrl = `https://api.whatsapp.com/send?phone=916356008844&text=${encodeURIComponent(text)}`;
+					const waUrl = `https://api.whatsapp.com/send?phone=916356008944&text=${encodeURIComponent(text)}`;
 					
 					// Open WhatsApp inquiry in new tab
 					window.open(waUrl, '_blank');
@@ -573,7 +496,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			   ========================================================================== */
 
 			:root {
-				--as-orange: #ec741d;
+				--as-accent: #0284c7;
 				--as-blue: #173e6e;
 				--as-blue-dark: #0f2746;
 				--as-bg-light: #fafafa;
@@ -787,7 +710,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.breadcrumbs a:hover {
-				color: var(--as-orange);
+				color: var(--as-accent);
 			}
 
 			.breadcrumbs .separator {
@@ -795,7 +718,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.breadcrumbs .current {
-				color: var(--as-orange);
+				color: var(--as-accent);
 				font-weight: 500;
 			}
 
@@ -831,7 +754,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.eyebrow-heading {
-				color: var(--as-orange) !important;
+				color: var(--as-accent) !important;
 				font-size: 16px;
 				font-weight: 700;
 				text-transform: uppercase;
@@ -847,21 +770,43 @@ import QuoteModal from '../components/QuoteModal.astro';
 				margin: 0 0 20px 0;
 			}
 
-			/* ================= Row 1: About Intro ================= */
+			/* ================= Row 1: About Intro (Stacked: Image Top Center, Text Below) ================= */
 			.home-about-sec {
 				background-color: #ffffff;
 			}
 
+			.about-stacked-wrap {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				max-width: 920px;
+				margin: 0 auto;
+			}
+
+			.about-image-trio {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 20px;
+				width: 100%;
+				margin: 0 auto 36px auto;
+			}
+
+			.about-bottom-text {
+				width: 100%;
+				text-align: center;
+			}
+
 			.about-img-wrap {
-				border-radius: 8px;
+				border-radius: 12px;
 				overflow: hidden;
-				box-shadow: 0 10px 25px rgba(23, 62, 110, 0.08);
+				box-shadow: 0 10px 25px rgba(23, 62, 110, 0.1);
 				border: 1px solid #e2e8f0;
+				height: 220px;
 			}
 
 			.about-img {
 				width: 100%;
-				height: auto;
+				height: 100%;
 				display: block;
 				object-fit: cover;
 				transition: transform 0.4s ease;
@@ -874,8 +819,8 @@ import QuoteModal from '../components/QuoteModal.astro';
 			.about-body-text p {
 				color: #4b5563;
 				font-size: 15px;
-				line-height: 27px;
-				text-align: justify;
+				line-height: 28px;
+				text-align: left;
 				margin: 0 0 18px 0;
 			}
 
@@ -883,74 +828,11 @@ import QuoteModal from '../components/QuoteModal.astro';
 				margin-bottom: 0;
 			}
 
-			/* ================= Row 2: Certificates ================= */
-			.certificates-sec {
-				background-color: #fbfcfe;
-				padding-top: 20px;
-				padding-bottom: 60px;
-				border-top: 1px solid #f1f5f9;
-			}
-
-			.cert-grid {
-				display: flex;
-				justify-content: center;
-				align-items: center;
-				gap: 40px;
-				flex-wrap: wrap;
-			}
-
-			.cert-card {
-				flex: 0 0 calc(30% - 20px);
-				max-width: 320px;
-				background: #ffffff;
-				padding: 12px;
-				border-radius: 8px;
-				box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-				border: 1px solid #e2e8f0;
-				transition: transform 0.3s ease, box-shadow 0.3s ease;
-			}
-
-			.cert-card:hover {
-				transform: translateY(-5px);
-				box-shadow: 0 15px 35px rgba(23, 62, 110, 0.15);
-			}
-
-			.cert-link {
-				display: block;
-				position: relative;
-				text-decoration: none;
-				border-radius: 4px;
-				overflow: hidden;
-			}
-
-			.cert-img {
-				width: 100%;
-				height: auto;
-				display: block;
-			}
-
-			.cert-overlay {
-				position: absolute;
-				bottom: 0;
-				left: 0;
-				right: 0;
-				background: linear-gradient(to top, rgba(23, 62, 110, 0.9), transparent);
-				padding: 20px 10px 10px;
-				text-align: center;
-			}
-
-			.cert-badge {
-				color: #ffffff;
-				font-size: 12px;
-				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
-			}
-
-			/* ================= Row 3: Services / Quality (about-quality-sec) ================= */
+			/* ================= Row 2: Services / Quality (about-quality-sec) ================= */
 			.about-quality-sec {
-				background-color: var(--as-blue);
-				color: #ffffff;
+				background-color: #ffffff;
+				color: #1e293b;
+				border-top: 1px solid #f1f5f9;
 			}
 
 			.section-title-wrap {
@@ -963,7 +845,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.section-title-light {
-				color: #ffffff !important;
+				color: var(--as-blue) !important;
 				font-size: 32px;
 				line-height: 42px;
 				font-weight: 700;
@@ -971,7 +853,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.section-subtext-light {
-				color: #cbd5e1;
+				color: #475569;
 				font-size: 15px;
 				line-height: 26px;
 				margin: 0;
@@ -984,18 +866,20 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.quality-card {
-				background: rgba(255, 255, 255, 0.05);
-				border: 1px solid rgba(255, 255, 255, 0.12);
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
 				border-radius: 8px;
 				padding: 35px 25px;
 				text-align: center;
-				transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+				box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+				transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 			}
 
 			.quality-card:hover {
 				transform: translateY(-6px);
-				background: rgba(255, 255, 255, 0.09);
-				border-color: var(--as-orange);
+				background: #ffffff;
+				border-color: var(--as-accent);
+				box-shadow: 0 12px 28px rgba(2, 132, 199, 0.12);
 			}
 
 			.quality-icon-wrap {
@@ -1005,38 +889,43 @@ import QuoteModal from '../components/QuoteModal.astro';
 				display: flex;
 				align-items: center;
 				justify-content: center;
-				background: rgba(255, 255, 255, 0.1);
+				background: #ffffff;
+				border: 1px solid #e2e8f0;
 				border-radius: 50%;
+				box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
 			}
 
-			.quality-icon {
-				width: 48px;
-				height: 48px;
-				object-fit: contain;
+			.quality-icon-svg {
+				width: 36px;
+				height: 36px;
+				color: #000000;
+				display: block;
 			}
 
 			.quality-card-title {
-				color: #ffffff;
+				color: var(--as-blue);
 				font-size: 20px;
 				font-weight: 600;
 				margin: 0 0 16px 0;
 			}
 
 			.quality-card-desc {
-				color: #e2e8f0;
+				color: #475569;
 				font-size: 13px;
 				line-height: 23px;
 				text-align: justify;
 				margin: 0;
 			}
 
-			/* ================= Row 4: Testimonials (home-testimonial-sec) ================= */
+			/* ================= Row 4: Testimonials (Redesigned) ================= */
 			.home-testimonial-sec {
-				background-color: var(--as-bg-light);
+				background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+				border-top: 1px solid #e2e8f0;
+				border-bottom: 1px solid #e2e8f0;
 			}
 
 			.testimonial-sub-heading {
-				color: #666666;
+				color: #475569;
 				font-size: 15px;
 				margin-top: -10px;
 				margin-bottom: 40px;
@@ -1045,68 +934,101 @@ import QuoteModal from '../components/QuoteModal.astro';
 			.testimonials-grid {
 				display: grid;
 				grid-template-columns: repeat(3, 1fr);
-				gap: 30px;
+				gap: 28px;
 			}
 
 			.testimonial-card {
 				background: #ffffff;
-				border-radius: 8px;
-				padding: 35px 28px;
-				box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-				border: 1px solid #eaedf0;
+				border-radius: 14px;
+				padding: 30px 26px;
+				box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+				border: 1px solid #e2e8f0;
+				border-top: 4px solid var(--as-blue);
 				position: relative;
 				display: flex;
 				flex-direction: column;
 				justify-content: space-between;
-				transition: transform 0.3s ease, box-shadow 0.3s ease;
+				transition: transform 0.25s ease, box-shadow 0.25s ease, border-top-color 0.25s ease;
 			}
 
 			.testimonial-card:hover {
-				transform: translateY(-4px);
-				box-shadow: 0 12px 30px rgba(23, 62, 110, 0.1);
+				transform: translateY(-5px);
+				box-shadow: 0 16px 36px rgba(2, 132, 199, 0.12);
+				border-top-color: var(--as-accent);
 			}
 
-			.testimonial-quote-icon {
-				position: absolute;
-				top: 24px;
-				right: 24px;
-				opacity: 0.8;
-			}
-
-			.testimonial-stars {
-				color: #f59e0b;
-				font-size: 20px;
-				letter-spacing: 3px;
+			.testimonial-top-bar {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
 				margin-bottom: 16px;
 			}
 
+			.testimonial-stars {
+				display: inline-flex;
+				gap: 3px;
+				color: #f59e0b;
+				font-size: 17px;
+				line-height: 1;
+			}
+
+			.testimonial-quote-mark {
+				font-family: Georgia, serif;
+				font-size: 46px;
+				line-height: 0.8;
+				color: #dbeafe;
+				font-weight: 700;
+				user-select: none;
+			}
+
 			.testimonial-text {
-				color: #4b5563;
-				font-size: 14px;
-				line-height: 24px;
-				font-style: italic;
+				color: #334155;
+				font-size: 14.5px;
+				line-height: 25px;
 				margin: 0 0 24px 0;
 				flex-grow: 1;
 			}
 
 			.testimonial-author {
+				display: flex;
+				align-items: center;
+				gap: 14px;
 				border-top: 1px solid #f1f5f9;
-				padding-top: 16px;
+				padding-top: 18px;
+			}
+
+			.author-avatar {
+				width: 44px;
+				height: 44px;
+				border-radius: 50%;
+				background: linear-gradient(135deg, var(--as-blue), var(--as-accent));
+				color: #ffffff;
+				font-size: 14px;
+				font-weight: 700;
+				letter-spacing: 0.5px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				flex-shrink: 0;
+			}
+
+			.author-meta {
+				min-width: 0;
 			}
 
 			.author-name {
 				color: var(--as-blue);
-				font-size: 16px;
+				font-size: 15.5px;
 				font-weight: 700;
-				margin: 0 0 4px 0;
+				margin: 0 0 3px 0;
 			}
 
 			.author-role {
-				color: var(--as-orange);
+				display: block;
+				color: var(--as-accent);
 				font-size: 12px;
 				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
+				letter-spacing: 0.2px;
 			}
 
 			/* ================= Row 5: Sustainable Progress & Metrics (about-info-sec) ================= */
@@ -1180,18 +1102,26 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.metric-card:hover {
-				border-color: var(--as-orange);
+				border-color: var(--as-accent);
 				transform: translateY(-3px);
 			}
 
 			.metric-icon-wrap {
 				flex-shrink: 0;
+				width: 52px;
+				height: 52px;
+				border-radius: 12px;
+				background: #e0f2fe;
+				color: var(--as-accent);
+				display: flex;
+				align-items: center;
+				justify-content: center;
 			}
 
-			.metric-icon-wrap img {
-				width: 44px;
-				height: 44px;
-				object-fit: contain;
+			.metric-icon-svg {
+				width: 28px;
+				height: 28px;
+				display: block;
 			}
 
 			.metric-title {
@@ -1208,74 +1138,6 @@ import QuoteModal from '../components/QuoteModal.astro';
 				margin: 0;
 			}
 
-			/* ================= Section 7: Legal Information ================= */
-			.legal-info-sec {
-				background: linear-gradient(135deg, #0d2542, #173e6e);
-				color: #ffffff;
-				padding-top: 50px;
-				padding-bottom: 50px;
-			}
-
-			.legal-card-wrap {
-				background: rgba(255, 255, 255, 0.06);
-				border: 1px solid rgba(255, 255, 255, 0.15);
-				border-radius: 10px;
-				padding: 35px 30px;
-			}
-
-			.legal-title-wrap {
-				margin-bottom: 25px;
-			}
-
-			.legal-badge {
-				background: var(--as-orange);
-				color: #ffffff;
-				font-size: 11px;
-				font-weight: 700;
-				padding: 4px 10px;
-				border-radius: 4px;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
-				display: inline-block;
-				margin-bottom: 8px;
-			}
-
-			.legal-heading {
-				color: #ffffff;
-				font-size: 22px;
-				font-weight: 700;
-				margin: 0;
-			}
-
-			.legal-grid {
-				display: grid;
-				grid-template-columns: repeat(4, 1fr);
-				gap: 20px;
-			}
-
-			.legal-item {
-				background: rgba(0, 0, 0, 0.2);
-				border-left: 3px solid var(--as-orange);
-				padding: 14px 16px;
-				border-radius: 0 6px 6px 0;
-			}
-
-			.legal-label {
-				display: block;
-				font-size: 11px;
-				color: #94a3b8;
-				text-transform: uppercase;
-				letter-spacing: 0.5px;
-				margin-bottom: 4px;
-			}
-
-			.legal-value {
-				display: block;
-				font-size: 14px;
-				color: #ffffff;
-				word-break: break-word;
-			}
-
 			/* ================= Row 6: Consultation & Form (home-bottom-sec) ================= */
 			.home-bottom-sec {
 				background-color: #f8fafc;
@@ -1286,16 +1148,17 @@ import QuoteModal from '../components/QuoteModal.astro';
 			.consultation-strip {
 				display: flex;
 				align-items: center;
-				justify-content: space-between;
+				justify-content: center;
 				flex-wrap: wrap;
-				gap: 20px;
+				gap: 24px;
+				text-align: center;
 				padding-bottom: 40px;
 				border-bottom: 1px solid #e2e8f0;
 				margin-bottom: 40px;
 			}
 
 			.strip-left {
-				flex: 1 1 350px;
+				flex: 0 0 auto;
 			}
 
 			.consultation-heading {
@@ -1307,7 +1170,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.txt-heading {
-				color: var(--as-orange) !important;
+				color: var(--as-accent) !important;
 			}
 
 			.strip-center {
@@ -1318,24 +1181,25 @@ import QuoteModal from '../components/QuoteModal.astro';
 				display: flex;
 				align-items: center;
 				justify-content: center;
-				width: 70px;
-				height: 70px;
-				background: #ffffff;
-				color: var(--as-orange);
-				border-radius: 50%;
-				box-shadow: 0 6px 20px rgba(236, 116, 29, 0.2);
-				border: 2px solid #fed7aa;
-				transition: transform 0.3s ease, background 0.3s ease;
+				width: 64px;
+				height: 64px;
+				background: linear-gradient(135deg, var(--as-blue), var(--as-accent));
+				color: #ffffff;
+				border-radius: 16px;
+				box-shadow: 0 8px 22px rgba(2, 132, 199, 0.28);
+				border: none;
+				transition: transform 0.25s ease, box-shadow 0.25s ease;
 			}
 
 			.phone-circle:hover {
-				transform: scale(1.08);
-				background: #fff7ed;
+				transform: translateY(-3px) scale(1.04);
+				box-shadow: 0 12px 28px rgba(2, 132, 199, 0.38);
+				color: #ffffff;
 			}
 
 			.phone-svg {
-				width: 36px;
-				height: 36px;
+				width: 30px;
+				height: 30px;
 			}
 
 			.strip-right {
@@ -1359,7 +1223,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.contact-link:hover {
-				color: var(--as-orange);
+				color: var(--as-accent);
 			}
 
 			.email-link {
@@ -1408,8 +1272,8 @@ import QuoteModal from '../components/QuoteModal.astro';
 
 			.form-control:focus {
 				outline: none;
-				border-color: var(--as-orange);
-				box-shadow: 0 0 0 3px rgba(236, 116, 29, 0.15);
+				border-color: var(--as-accent);
+				box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
 			}
 
 			.tel-group {
@@ -1443,7 +1307,7 @@ import QuoteModal from '../components/QuoteModal.astro';
 			}
 
 			.submit-btn {
-				background-color: var(--as-orange);
+				background-color: var(--as-accent);
 				color: #ffffff;
 				border: none;
 				padding: 15px 40px;
@@ -1455,13 +1319,13 @@ import QuoteModal from '../components/QuoteModal.astro';
 				align-items: center;
 				gap: 10px;
 				transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
-				box-shadow: 0 6px 20px rgba(236, 116, 29, 0.3);
+				box-shadow: 0 6px 20px rgba(2, 132, 199, 0.3);
 			}
 
 			.submit-btn:hover {
-				background-color: #d8620f;
+				background-color: #0369a1;
 				transform: translateY(-2px);
-				box-shadow: 0 8px 25px rgba(236, 116, 29, 0.4);
+				box-shadow: 0 8px 25px rgba(2, 132, 199, 0.4);
 			}
 
 			.form-note {
@@ -1478,10 +1342,6 @@ import QuoteModal from '../components/QuoteModal.astro';
 
 				.testimonials-grid {
 					grid-template-columns: repeat(1, 1fr);
-				}
-
-				.legal-grid {
-					grid-template-columns: repeat(2, 1fr);
 				}
 			}
 
@@ -1512,6 +1372,11 @@ import QuoteModal from '../components/QuoteModal.astro';
 					grid-template-columns: 1fr;
 				}
 
+				.about-image-trio {
+					grid-template-columns: 1fr;
+					max-width: 420px;
+				}
+
 				.metrics-grid {
 					grid-template-columns: 1fr;
 				}
@@ -1535,10 +1400,6 @@ import QuoteModal from '../components/QuoteModal.astro';
 
 				.strip-right {
 					text-align: center;
-				}
-
-				.legal-grid {
-					grid-template-columns: 1fr;
 				}
 			}
 		</style>

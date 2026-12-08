@@ -24,17 +24,18 @@ const isServices =
 
 <header class="as-header" id="as-site-header">
 	<div class="as-header-container">
-		<!-- 1. Left: Official Brand Logo -->
+		<!-- 1. Left: Brand Emblem + HTML Text -->
 		<a href="/" class="as-logo-link" aria-label="AquaShakti Home">
 			<img
-				src="/images/aquashakti-logo-transparent.png"
-				alt="AquaShakti"
-				class="as-logo-img"
-				width="200"
-				height="44"
+				src="/images/logo-circle.png"
+				alt=""
+				class="as-logo-emblem"
+				width="42"
+				height="42"
 				loading="eager"
 				decoding="async"
 			/>
+			<span class="as-logo-text">AquaShakti</span>
 		</a>
 
 		<!-- 2. Center: Navigation Links -->
@@ -167,36 +168,19 @@ const isServices =
 			</ul>
 		</nav>
 
-		<!-- 3. Right: Phone Number with Ringing Handset Icon -->
+		<!-- 3. Right: WhatsApp Quick Chat + Mobile Drawer Toggle Button -->
 		<div class="as-header-right">
 			<a
-				href="tel:+916356008844"
-				class="as-phone-link"
-				aria-label="Call +91 6356008844"
+				href="https://api.whatsapp.com/send?phone=916356008944&text=Hello%20AquaShakti%2C%20I%20am%20interested%20in%20a%20product%20demo%20and%20quotation."
+				target="_blank"
+				rel="noopener noreferrer"
+				class="as-nav-wa"
+				aria-label="Chat on WhatsApp"
+				title="Chat on WhatsApp"
 			>
-				<div class="as-phone-icon-wrap" aria-hidden="true">
-					<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-						<!-- Handset -->
-						<path
-							d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
-							fill="#f26522"></path>
-						<!-- Ring waves -->
-						<path
-							d="M14.05 2a9 9 0 0 1 8 7.94"
-							stroke="#f26522"
-							stroke-width="2.2"
-							stroke-linecap="round"></path>
-						<path
-							d="M14.05 6A5 5 0 0 1 18 10"
-							stroke="#f26522"
-							stroke-width="2.2"
-							stroke-linecap="round"></path>
-					</svg>
-				</div>
-				<div class="as-phone-details">
-					<span class="as-phone-title">Phone Number</span>
-					<span class="as-phone-value">+91 6356008844</span>
-				</div>
+				<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+					<path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.41a8.16 8.16 0 0 1 2.4 5.83c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.08l-.29-.17-3.12.82.83-3.04-.19-.31c-.78-1.28-1.2-2.76-1.2-4.46 0-4.54 3.7-8.24 8.25-8.24v.01zm4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.38-.43.13-.14.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.71 4.29 3.8 2.52 1.09 2.52.73 2.97.69.45-.04 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3z"/>
+				</svg>
 			</a>
 
 			<!-- Mobile Drawer Toggle Button -->
@@ -285,27 +269,27 @@ const isServices =
 			</li>
 		</ul>
 		<div class="as-mobile-phone-wrap">
-			<a href="tel:+916356008844" class="as-mobile-phone-card" aria-label="Call +91 6356008844">
+			<a href="tel:+916356008944" class="as-mobile-phone-card" aria-label="Call 6356008944">
 				<div class="as-phone-icon-wrap" aria-hidden="true">
 					<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
 						<path
 							d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
-							fill="#f26522"></path>
+							fill="#18346f"></path>
 						<path
 							d="M14.05 2a9 9 0 0 1 8 7.94"
-							stroke="#f26522"
+							stroke="#18346f"
 							stroke-width="2.2"
 							stroke-linecap="round"></path>
 						<path
 							d="M14.05 6A5 5 0 0 1 18 10"
-							stroke="#f26522"
+							stroke="#18346f"
 							stroke-width="2.2"
 							stroke-linecap="round"></path>
 					</svg>
 				</div>
 				<div class="as-phone-details">
-					<span class="as-phone-title">Phone Number</span>
-					<span class="as-phone-value">+91 6356008844</span>
+					<span class="as-phone-title">24/7 Helpline</span>
+					<span class="as-phone-value">6356008944</span>
 				</div>
 			</a>
 		</div>
@@ -318,8 +302,8 @@ const isServices =
 <style>
 	:root {
 		--as-navy: #18346f;
-		--as-orange: #f26522;
-		--as-orange-hover: #e05514;
+		--as-accent: #0284c7;
+		--as-accent-hover: #0369a1;
 	}
 
 	.as-header {
@@ -357,15 +341,26 @@ const isServices =
 	.as-logo-link {
 		display: inline-flex;
 		align-items: center;
+		gap: 0.65rem;
 		text-decoration: none;
 		flex-shrink: 0;
 	}
 
-	.as-logo-img {
-		height: 44px;
-		width: auto;
+	.as-logo-emblem {
+		height: 42px;
+		width: 42px;
 		display: block;
 		object-fit: contain;
+		flex-shrink: 0;
+	}
+
+	.as-logo-text {
+		font-size: 1.45rem;
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		color: #18346f;
+		line-height: 1;
+		white-space: nowrap;
 	}
 
 	/* Desktop Menu */
@@ -406,11 +401,11 @@ const isServices =
 	}
 
 	.as-menu-item:hover {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	.as-menu-item.active {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	.as-chevron {
@@ -435,7 +430,7 @@ const isServices =
 		min-width: 275px;
 		background: #ffffff;
 		border: 1px solid #e5e7eb;
-		border-top: 3px solid #f26522;
+		border-top: 3px solid #0284c7;
 		border-radius: 0 0 6px 6px;
 		box-shadow:
 			0 12px 28px -4px rgba(0, 0, 0, 0.12),
@@ -478,16 +473,37 @@ const isServices =
 
 	.as-dropdown-link:hover {
 		background-color: #f8fafc;
-		color: #f26522;
+		color: #0284c7;
 		padding-left: 1.45rem;
 	}
 
-	/* Phone Number Area */
+	/* Header Right & WhatsApp Button */
 	.as-header-right {
 		display: flex;
 		align-items: center;
-		gap: 1rem;
+		gap: 0.75rem;
 		flex-shrink: 0;
+	}
+
+	.as-nav-wa {
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		background: #25d366;
+		color: #ffffff;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		text-decoration: none;
+		box-shadow: 0 3px 10px rgba(37, 211, 102, 0.35);
+		transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.as-nav-wa:hover {
+		background: #20ba5a;
+		color: #ffffff;
+		transform: translateY(-2px) scale(1.05);
+		box-shadow: 0 5px 14px rgba(37, 211, 102, 0.5);
 	}
 
 	.as-phone-link {
@@ -534,7 +550,7 @@ const isServices =
 	}
 
 	.as-phone-link:hover .as-phone-value {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	/* Mobile Toggle */
@@ -622,8 +638,8 @@ const isServices =
 
 	.as-mobile-link:hover,
 	.as-mobile-link.active {
-		color: #f26522;
-		background-color: #fef3eb;
+		color: #0284c7;
+		background-color: #e0f2fe;
 	}
 
 	/* Mobile Products Accordion */
@@ -655,7 +671,7 @@ const isServices =
 
 	.as-mobile-acc-summary:hover,
 	.as-mobile-acc-summary.active {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	.as-mobile-acc-chevron {
@@ -695,7 +711,7 @@ const isServices =
 	}
 
 	.as-mobile-nested-link:hover {
-		color: #f26522;
+		color: #0284c7;
 		background: #f8fafc;
 		padding-left: 0.75rem;
 	}
@@ -715,7 +731,7 @@ const isServices =
 	}
 
 	.as-mobile-view-all:hover {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	.as-mobile-phone-wrap {
@@ -760,7 +776,7 @@ const isServices =
 	}
 
 	.as-mobile-phone-card:hover .as-phone-value {
-		color: #f26522;
+		color: #0284c7;
 	}
 
 	@media (max-width: 1040px) {
@@ -787,9 +803,12 @@ const isServices =
 			height: 60px;
 			min-height: 60px;
 		}
-		.as-logo-img {
-			height: 38px;
-			max-width: 175px;
+		.as-logo-emblem {
+			height: 36px;
+			width: 36px;
+		}
+		.as-logo-text {
+			font-size: 1.2rem;
 		}
 		.as-mobile-toggle {
 			width: 38px;
